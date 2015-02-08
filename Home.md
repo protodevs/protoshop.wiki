@@ -1,4 +1,4 @@
-`<html>
+<html>
 <head>
 <title>Protoshop wiki</title>
 <link rel="stylesheet" href="http://bootswatch.com/paper/bootstrap.min.css">
@@ -13,4 +13,4 @@
 </div>
 </div>
 </body>
-`
+</html>
